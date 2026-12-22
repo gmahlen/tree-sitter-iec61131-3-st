@@ -945,7 +945,7 @@ export default grammar({
       seq(
         kw('FUNCTION'),
         field('name', $.identifier),
-        ':',
+        optional(':'),
         field('return_type', $._type_specifier),
         repeat($._var_block),
         field('body', optional($._statement_list)),
